@@ -1,33 +1,39 @@
 # 신현성 · Hyunseong Shin
 
-웹 풀스택, 온디바이스·에지 AI, 데이터 분석 프로젝트를 만듭니다.  
-아래는 현재 정리된 **19개 프로젝트**를 처음 보는 분도 빠르게 파악할 수 있도록 **프로젝트**와 **데이터 분석**으로 나누어 정리한 목록입니다.
+웹 풀스택, 하드웨어·IoT, 데이터 분석 및 온디바이스 AI 프로젝트를 만듭니다.  
+아래는 현재 포트폴리오에 정리된 **19개 프로젝트**를 **웹·서비스(11) · 하드웨어·IoT(3) · 데이터 분석·AI(5)** 세 영역으로 나누어 처음 보는 분도 빠르게 이해할 수 있게 정리한 목록입니다.
 
 ---
 
-## 프로젝트 (15)
+## 웹 · AI 서비스 (11)
 
 | 기간 | 프로젝트 | 한 줄 소개 | 핵심 기술 | 저장소 · 링크 |
 |---|---|---|---|---|
 | 2026.11 – 진행 중 | **Pebble** | 고정 카메라 배드민턴 복식 영상에서 랠리 구간, 선수 2D 코트 좌표, 6종 타구를 자동 분석하는 컴퓨터 비전 시스템 | Python, PyTorch, YOLO11, TrackNetV3, FastAPI | 로컬 프로젝트 |
 | 2026.10 – 2026.11 | **UsageScope** | ChatGPT·Claude Code·BizRouter 남은 한도를 Windows 상단 플로팅 위젯과 HTML 대시보드로 보여주는 앱 | PowerShell, WPF, C# COM, DPAPI | 로컬 프로젝트 |
-| 2026.10 – 2026.11 | **Office Node** | Raspberry Pi 4·ESP32-C3 기반 스마트팜 서보·펌프 웹 제어, 서명 티켓 스트림 게이트웨이, 정량 급수 및 개인 NAS 노드 | Raspberry Pi 4, ESP32-C3, Python, OpenCV, Ollama | 로컬 · Pi 배포 |
 | 2026.10 | **Dream Dictionary** | 꿈 상징 에피소드 JSON에서 원문 유사도 검사·AI 프롬프트·ASS 자막·FFmpeg 9:16 숏폼 영상을 생성하는 제작 도구 | Node.js, FFmpeg, sharp, SVG | 로컬 프로젝트 |
-| 2026.09 | **SafeStep AI** | RDK X5 BPU와 단안 RGB 카메라로 지면 깊이·단차를 실시간 분석해 다음 세 걸음을 스마트폰 AR HUD로 안내하는 보행 보조 시스템 | Python, OpenCV, MiDaS(int8 BPU), RDK X5 | 로컬 · 에지 보드 |
 | 2026.09 – 2026.11 | **자동매매 봇** | 단일 전략 모듈(`strategy.py`)로 업비트 BTC 4시간봉 백테스트와 24시간 모의·실거래 안전장치를 운영하는 시스템 | Python, SQLite(WAL), Upbit API, Telegram | 로컬 프로젝트 |
 | 2026.08 – 2026.11 | **MediRA** | PubMed·Crossref 논문 근거 검색과 연구 질문→가설→판정 다중 에이전트, 제로 의존성 연구 웹 V2 콘솔을 갖춘 의료 AI 연구 보조 시스템 | Python, FastAPI, SQLite FTS5, Vanilla ESM, SSE | 비공개 저장소 |
 | 2026.08 – 2026.10 | **월릿 (financeApp)** | 월급 비율 예산으로 오늘 권장 소비액을 계산하고 Android 금융알림 자동 수집·월간 리포트·청년정책을 통합한 가계부 앱 | Flutter, Kotlin, Express 5, TypeScript, PostgreSQL | [Client](https://github.com/hyunsung213/financeApp_client) · [Backend](https://github.com/hyunsung213/financeApp_backend) |
-| 2026.07 – 2026.11 | **소셜 식물 키우기 웹 (싹키워)** | 스마트팜 작물을 분양받아 서명 티켓 기반 실시간 카메라 영상·센서를 보고 성장 기록·Y-Farm 정량 급수를 요청하는 모바일 웹(PWA) | Next.js 16, Express, MongoDB, RDK X5, OpenCV | [Live](https://wave-root-client.vercel.app) · [Client](https://github.com/hyunsung213/wave_root_client) · [Backend](https://github.com/hyunsung213/wave_root_backend) |
 | 2026.07 | **도담 (마음통화)** | 가족·연인과의 통화 기록을 업로드하면 AI 통화 일기·대화 온도·관계 피드백·선물 추천으로 정리하는 모바일 프레임 Next.js UI MVP | Next.js 16, TypeScript, Recharts, Framer Motion | [Live](https://call-rog-ai.vercel.app/) · [Repo](https://github.com/hyunsung213/call_rog_ai) |
 | 2026.05 – 2026.06 | **이응 (Ieung)** | 외국인 학습자가 한국 문화 어휘로 작문하면 국립국어원 사전·말뭉치 RAG로 문법·의미를 교정하고 상황별 표현을 제안하는 AI 튜터 | Next.js 16, Express, PostgreSQL, Flask, ChromaDB, Gemini | [Live](https://culture-frontend-eosin.vercel.app/) · [Front](https://github.com/hyunsung213/culture_frontend) · [Back](https://github.com/hyunsung213/culture_backend) · [RAG](https://github.com/hyunsung213/RAG-LLM) |
-| 2026.04 – 2026.05 | **MIMIC-III ICU 악화 예측** | MIMIC-III 정적·활력징후·투약·임상 노트를 1시간 격자로 묶어 1·2시간 뒤 SOFA 기반 악화를 예측하는 PyTorch 게이트 융합 모델과 데이터 백엔드 | Python, PyTorch, Dask, Flask, PostgreSQL, Docker | 로컬 프로젝트 |
 | 2025.06 – 2025.11 | **코니 (Cony)** | 회원제·5인 자동 대진·Elo 레이팅(v1)에서 비회원 신청·입금 승인·Solapi 문자·Discord 알림(v2)으로 발전시킨 배드민턴 소셜 매칭 플랫폼 | Next.js 15, Express, Sequelize, PostgreSQL, Solapi | v2: [Client](https://github.com/hyunsung213/cony_client) · [Back](https://github.com/hyunsung213/cony_backend) / v1: [Client](https://github.com/hyunsung213/sport_client) · [Back](https://github.com/hyunsung213/sport_backend) |
 | 2025.04 – 2025.05 | **EmergencyAlert** | 서울시 공공데이터 대피소·응급실 지도, 실시간 재난문자 Papago 자동 번역, 기상청 단기예보와 22종 행동요령을 4개 언어로 제공하는 모바일 앱 | Expo 53, React Native, TypeScript, Express, MongoDB | [App](https://github.com/hyunsung213/Emergency_Alert_Front) |
 | 2025.03 – 2025.08 | **ESG 프로젝트** | 온실가스 배출 대시보드(GreenGauge), 뉴스 감성 기반 ESG 등급 예측(GS24), 공시 보고서 자동화(ESGWorks)까지 3단계로 확장한 ESG 플랫폼 | Next.js, Express, Spring Boot, Django, Kafka, PyTorch | [1차](https://github.com/esg-bitcamp-team3/front) · [2차](https://github.com/esg-bitcamp-team3/gs24-client) · [3차](https://github.com/esg-bitcamp-team3/esg-works-front) |
 
 ---
 
-## 데이터 분석 · 온디바이스 AI (4)
+## 하드웨어 · IoT · 에지 AI (3)
+
+| 기간 | 프로젝트 | 한 줄 소개 | 핵심 기술 | 저장소 · 링크 |
+|---|---|---|---|---|
+| 2026.10 – 2026.11 | **Office Node** | Raspberry Pi 4·ESP32-C3 기반 스마트팜 서보·펌프 웹 제어, 서명 티켓 스트림 게이트웨이, 정량 급수 및 개인 NAS 노드 | Raspberry Pi 4, ESP32-C3, Python, OpenCV, Ollama | 로컬 · Pi 배포 |
+| 2026.09 | **SafeStep AI** | RDK X5 BPU와 단안 RGB 카메라로 지면 깊이·단차를 실시간 분석해 다음 세 걸음을 스마트폰 AR HUD로 안내하는 보행 보조 시스템 | Python, OpenCV, MiDaS(int8 BPU), RDK X5 | 로컬 · 에지 보드 |
+| 2026.07 – 2026.11 | **소셜 식물 키우기 웹 (싹키워)** | 스마트팜 작물을 분양받아 서명 티켓 기반 실시간 카메라 영상·센서를 보고 성장 기록·Y-Farm 정량 급수를 요청하는 모바일 웹(PWA) | Next.js 16, Express, MongoDB, RDK X5, OpenCV | [Live](https://wave-root-client.vercel.app) · [Client](https://github.com/hyunsung213/wave_root_client) · [Backend](https://github.com/hyunsung213/wave_root_backend) |
+
+---
+
+## 데이터 분석 · 온디바이스 AI (5)
 
 | 기간 | 프로젝트 | 한 줄 소개 | 핵심 기술 |
 |---|---|---|---|
@@ -35,6 +41,7 @@
 | 2026.05 – 2026.07 | **노인을 위한 나라는 있다** | 서울 25개 자치구 공공데이터 29종으로 노인 친화 지표 28개를 구축하고 PCA·K-Means 군집과 TOPSIS·유사도 네트워크로 인프라 사각지대를 도출한 분석 보고서 | Python, pandas, scikit-learn, NetworkX, Plotly, GeoJSON |
 | 2026.05 – 2026.06 | **지하철 혼잡도 분석** | 서울 지하철 혼잡도·승하차·생활인구를 MariaDB 데이터마트로 구축하고 순수 Python과 PySpark의 집계·예측 성능을 정량 비교하는 Docker 기반 대시보드 | Python, FastAPI, PySpark, Spark MLlib, MariaDB, Docker |
 | 2026.05 – 2026.06 | **지하철 무임수송·혼잡도 분석** | 서울 지하철 40개 역 3개년 노인 승하차·혼잡도 데이터로 무임승차 가설을 통계 검증하고 가격 탄력성 기반 요금 개편 시나리오별 적자 보전율을 시뮬레이션한 분석 | Python, pandas, SciPy, Matplotlib, Chart.js |
+| 2026.04 – 2026.05 | **중증악화예측 (MIMIC-III)** | MIMIC-III 정적·활력징후·투약·임상 노트를 1시간 격자로 묶어 1·2시간 뒤 SOFA 기반 ICU 악화를 예측하는 PyTorch 게이트 융합 모델과 적재·조회 백엔드 | Python, PyTorch, Dask, Flask, PostgreSQL, Docker |
 
 ---
 
